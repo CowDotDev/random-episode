@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hulu Random Episode</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Random Episode</h1>
+    <label class="switch" title="Turn the extension on or off">
+      <input type="checkbox" id="enabled">
+      <span class="slider"></span>
+    </label>
+  </header>
+  <p id="state" class="state"></p>
+
+  <section id="options">
+    <label class="row">
+      <span>Random episode when one ends</span>
+      <input type="checkbox" id="autoOnEnd">
+    </label>
+    <label class="row">
+      <span>Show &ldquo;Random episode&rdquo; button</span>
+      <input type="checkbox" id="showButton">
+    </label>
+  </section>
+
+  <section class="history">
+    <div class="history-head">
+      <h2>Recently played</h2>
+      <button id="forgetAll" type="button" class="link" hidden>Forget all</button>
+    </div>
+    <p class="muted">Not picked again until half the show has played since.</p>
+    <ul id="historyList"></ul>
+    <p id="historyEmpty" class="muted" hidden>Nothing yet. Episodes you play show up here by series.</p>
+  </section>
+  <script src="popup.js"></script>
+</body>
+</html>

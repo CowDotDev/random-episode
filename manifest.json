@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Hulu Random Episode",
+  "version": "1.4.0",
+  "description": "Jump to a random episode of the Hulu series you're watching, when an episode ends or with one click.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.hulu.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.hulu.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://www.hulu.com/*"],
+      "js": ["page.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "action": {
+    "default_title": "Hulu Random Episode",
+    "default_popup": "popup.html"
+  }
+}
