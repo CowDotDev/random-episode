@@ -1,4 +1,4 @@
-// Hulu Random Episode - runs in the page's own JavaScript world (see manifest.json).
+// Random Episode - runs in the page's own JavaScript world (see manifest.json).
 //
 // Hulu's player lives in the page, out of reach of the extension's content script, and
 // it only seeks properly through its own API: setting the <video>'s currentTime on an

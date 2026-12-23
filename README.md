@@ -25,8 +25,6 @@ A Chrome extension that jumps to a random episode of the series you're watching.
 4. Click **Load unpacked** and select the folder that contains `manifest.json`.
 5. Open or refresh Hulu and play an episode.
 
-It appears in Chrome as **Hulu Random Episode**.
-
 ---
 
 Unofficial project, not affiliated with or endorsed by Hulu.

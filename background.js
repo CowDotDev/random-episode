@@ -1,4 +1,4 @@
-// Hulu Random Episode - background service worker.
+// Random Episode - background service worker.
 //
 // Puts a Hulu tab's window into fullscreen after a random jump, and back afterwards.
 // Unlike the player's own fullscreen, window fullscreen doesn't need a click first.

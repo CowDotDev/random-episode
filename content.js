@@ -1,4 +1,4 @@
-// Hulu Random Episode - content script.
+// Random Episode - content script.
 //
 // On a watch page (/watch/<episode id>) it asks Hulu's own content API which series
 // the episode belongs to, loads that series' full episode list (every season), and

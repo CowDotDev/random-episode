@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Hulu Random Episode",
+  "name": "Random Episode",
   "version": "1.4.0",
   "description": "Jump to a random episode of the Hulu series you're watching, when an episode ends or with one click.",
   "permissions": ["storage"],
@@ -22,7 +22,7 @@
     }
   ],
   "action": {
-    "default_title": "Hulu Random Episode",
+    "default_title": "Random Episode",
     "default_popup": "popup.html"
   }
 }
